@@ -2,14 +2,6 @@
 
 This project is to complete Coding Assignment 11, which requires setting up the dev environments using Docker Containers and submitting a Docker file. This README documents my step-by-step process, including creating project folders and required files.
 
-##
-- [Installation](#installation)
-- [Usage](#usage)
-- [Features](#features)
-- [Example](#example)
-- [Contributing](#contributing)
-- [License](#license)
-
 ## Workflow
 The following is a step-by-step operation procedure.
 
@@ -139,13 +131,22 @@ Create a file named `README.md` in the root directory.
 This document contains information including the project purpose, each step of the operation process, the Dockerfile content, how to run development and production containers, and the Git commit steps.
 Open the `README.md` file in VS Code, write and update all operations from start to finish.
 
-###
+### Step 13: Push to GitHub
 1. Create a new repository on GitHub (do not initialize the README)
 2. Add a remote repository:
 ```bash
 git remote add origin https://github.com/Yirui-Huang227/coding_assignment11_huang_yirui.git
 ```
-3.Rename master to main:
+3. Add all files and commit
+```bash
+git add .
+git commit -m "Initial commit"
+```
+4. Rename master to main:
 ```bash
 git branch -m master main
+```
+5. Push to GitHub
+```bash
+git push -u origin main
 ```
