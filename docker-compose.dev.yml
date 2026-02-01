@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  app:
+    container_name: huang_yirui_coding_assignment11
+    build:
+      context: .
+    volumes:
+      - ./huang_yirui_site/src:/app/src
+    ports:
+      - 7775:3000
+    command: npm start
