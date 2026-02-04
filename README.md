@@ -29,11 +29,11 @@ git init
 ### Step 4: Create React App with TypeScript
 Run the code below into WSL2 Terminal; it will take some time, and when it finishes, it will display "Happy hacking!".
 ```bash
-npx create-react-app yirui_huang_site --template typescript
+npx create-react-app huang_yirui_site --template typescript
 ```
 
 ### Step 5: Edit App.tsx
-Open `yirui_huang_site/src/App.tsx` in VS Code.
+Open `huang_yirui_site/src/App.tsx` in VS Code.
 Replace the contents of the file with the following content and save it.
 ```tsx
 function App() {
